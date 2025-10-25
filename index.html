@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RockSwap — Buy. Sell. Swap. On The Rock.</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --turq:#2CC1B0; --coral:#F45B69; --char:#333333; --muted:#777;
+    --bg:#fff; --radius:12px;
+  }
+  *{box-sizing:border-box}
+  body{font-family:Inter,system-ui,Arial; margin:0; color:var(--char); background:var(--bg);}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid #eee}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo-square{width:48px;height:48px;border-radius:10px;background:var(--turq);display:flex;align-items:center;justify-content:center;color:#fff;font-family:Poppins;font-weight:700}
+  .search{flex:1;max-width:640px;margin:14px auto;display:flex;gap:8px;padding:12px;border-radius:999px;background:#f6f8f7;align-items:center}
+  .search input{border:0;background:transparent;outline:none;padding:8px 12px;font-size:15px;width:100%}
+  .hero{padding:36px 28px;background:linear-gradient(90deg, rgba(44,193,176,0.06), rgba(244,91,105,0.03));display:flex;flex-direction:column;gap:12px}
+  .hero h1{font-family:Poppins;font-size:28px;margin:0;color:var(--char)}
+  .hero p{margin:0;color:var(--muted)}
+  .cta{margin-top:10px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;background:var(--turq)}
+  .container{max-width:1100px;margin:20px auto;padding:0 18px}
+  .cats{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0}
+  .cat{padding:10px 14px;border-radius:12px;background:#fff;border:1px solid #eee;min-width:120px;text-align:center;font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:18px}
+  .card{border-radius:12px;overflow:hidden;border:1px solid #eee;background:#fff}
+  .card img{width:100%;height:190px;object-fit:cover;display:block}
+  .card .info{padding:10px}
+  .price{font-weight:700;color:var(--char)}
+  .meta{font-size:13px;color:var(--muted);margin-top:6px}
+  footer{padding:28px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #eee}
+  @media (min-width:900px){ .hero{flex-direction:row;justify-content:space-between;align-items:center} .hero h1{font-size:36px} }
+</style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">
+      <div class="logo-square">R</div>
+      <div>
+        <div style="font-weight:700">RockSwap</div>
+        <div style="font-size:12px;color:var(--muted)">Buy. Sell. Swap. On The Rock.</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:12px;align-items:center">
+      <a class="btn" href="#">Sell</a>
+      <a href="#" style="color:var(--char);text-decoration:none;font-weight:600">Sign in</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div>
+      <h1>Buy. Sell. Swap. <br><span style="color:var(--turq)">On The Rock.</span></h1>
+      <p>Local second-hand marketplace — no shipping, no customs. Meet up, pay cash, and find great local deals.</p>
+      <div class="cta"><a class="btn" href="#">Start selling — it’s free</a></div>
+    </div>
+    <div style="max-width:420px">
+      <div class="search" role="search">
+        <input placeholder="Search items, e.g. 'Denim jacket', 'Ikea lamp'">
+        <button class="btn" style="background:var(--coral)">Search</button>
+      </div>
+      <div style="margin-top:10px;font-size:13px;color:var(--muted)">Popular: kids toys · sofas · winter coats</div>
+    </div>
+  </div>
+
+  <main class="container">
+    <h3 style="margin:0 0 8px 0">Categories</h3>
+    <div class="cats">
+      <div class="cat">Clothes</div>
+      <div class="cat">Home</div>
+      <div class="cat">Electronics</div>
+      <div class="cat">Kids</div>
+      <div class="cat">Furniture</div>
+      <div class="cat">Beauty</div>
+    </div>
+
+    <h3 style="margin-top:18px">Featured listings</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="">
+        <div class="info">
+          <div class="price">£18</div>
+          <div class="meta">Levi’s denim jacket — size M · 3 days ago · Ocean Village</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="">
+        <div class="info">
+          <div class="price">£40</div>
+          <div class="meta">Solid oak coffee table · Good condition · 1 day ago · Casemates</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1542060749-6eb0d86ba56c?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="">
+        <div class="info">
+          <div class="price">£120</div>
+          <div class="meta">iPhone 11 (64GB) — 9/10 condition · 5 days ago · Gibraltar Centre</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1520975673122-4a0f3d0d6f9a?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="">
+        <div class="info">
+          <div class="price">£8</div>
+          <div class="meta">Kids toy bundle · like new · 2 days ago · Little Bay</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;padding:0 18px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>RockSwap</strong><div style="font-size:13px;color:var(--muted)">Buy. Sell. Swap. On The Rock.</div>
+        </div>
+        <div style="font-size:14px">Need help? <a href="#" style="color:var(--turq);text-decoration:none">FAQ & Safety tips</a></div>
+      </div>
+      <div style="margin-top:18px;color:var(--muted)">© RockSwap — built for Gibraltar</div>
+    </div>
+  </footer>
+</body>
+</html>
